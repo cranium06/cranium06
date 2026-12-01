@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Abdulrahman@06
+- 👋 Hi, I’m Abdulrahman Adekola
 - 👀 I’m interested in an entry level role or internship in cyber security 
 - 🌱 I’m currently learning cyber security 
 - 💞️ I’m looking to collaborate on securing accounts and systems 
